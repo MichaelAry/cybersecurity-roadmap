@@ -4,6 +4,57 @@
 
 Для каждой темы выбери один основной курс. Справочники нужны для конкретного задания. В русскоязычном конспекте рядом с переводом оставляй английский термин для поиска в документации.
 
+## Быстрый старт на русском
+
+| Задача | Ресурс | Что сделать |
+|---|---|---|
+| Освоить терминал | [Введение в Linux](https://stepik.org/course/73/promo) | Пройди файлы, права и потоки ввода |
+| Научиться читать историю | [Pro Git](https://git-scm.com/book/ru/v2) | Воспроизведи изменение отчёта в отдельной ветке |
+| Понять сеть | [Основы компьютерных сетей](https://stepik.org/course/208904/promo) | Нарисуй два маршрута из недели 09 |
+| Начать программировать | [Поколение Python](https://stepik.org/course/58852/promo) и [хендбук Яндекса](https://education.yandex.ru/handbook/python) | Реализуй счётчики статусов |
+| Разобраться в асинхронности | [JavaScript](https://learn.javascript.ru/) | Свяжи Promise с состояниями интерфейса |
+| Закрепить SQL | [Тренажёр](https://stepik.org/course/63054/promo) | Выполни JOIN и сгруппируй результаты |
+| Понять метрики | [Основы статистики](https://stepik.org/course/76/promo) | Поясни выбор знаменателя |
+
+[Книги по уровням и разделам](BOOKS.md) · [Календарь](PLAN.md)
+
+## Дополнительные материалы по неделям
+
+| Неделя | Материал | Что взять |
+|---|---|---|
+| [01](weeks/01.md) | [Stepik · Введение в Linux](https://stepik.org/course/73/promo) | Начни с терминала и файлов. Практику по удалённым серверам можно отложить. |
+| [03](weeks/03.md) | [Визуализация структур данных](https://visualgo.net/en) | Проиграй последовательный поиск и работу очереди, затем повтори на бумаге. |
+| [05](weeks/05.md) | [Руководство Bash](https://man7.org/linux/man-pages/man1/bash.1.html) | Pipelines, Redirections, Exit Status. Открывай по одному вопросу. |
+| [06](weeks/06.md) | [systemd.timer](https://www.freedesktop.org/software/systemd/man/latest/systemd.timer.html) | Сравни календарный запуск с интервалом после старта. |
+| [08](weeks/08.md) | [Learn Git Branching на русском](https://learngitbranching.js.org/?locale=ru_RU) | Пройди ветвление и слияние в симуляторе до работы со своей копией. |
+| [09](weeks/09.md) | [Stepik · Основы компьютерных сетей](https://stepik.org/course/208904/promo) | Вернись к разделам о локальной сети и адресации, если трудно объяснить путь пакета. |
+| [12](weeks/12.md) | [RFC 9111 · HTTP Caching](https://www.rfc-editor.org/rfc/rfc9111) | На неделе 17 сравни хранение ответа и проверку его актуальности. |
+| [14](weeks/14.md) | [Python · argparse](https://docs.python.org/3/library/argparse.html) | Добавь справку и обязательный путь к входному файлу. |
+| [15](weeks/15.md) | [Stepik · Основы статистики](https://stepik.org/course/76/promo) | Разбери описательную статистику. Сравни медиану и среднее времени ответа. |
+| [16](weeks/16.md) | [MDN · Fetch](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch) | Сопоставь обработку отклонённого Promise и ответа с ошибочным статусом. |
+| [18](weeks/18.md) | [MDN · Web Storage](https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API) | Уточни, какие данные разделяют разные окна. |
+| [21](weeks/21.md) | [React · Thinking in React](https://react.dev/learn/thinking-in-react) | Отдели состояние интерфейса от вычисляемых значений. |
+| [22](weeks/22.md) | [Stepik · Введение в базы данных](https://stepik.org/course/551/promo) | Уточни связи и ключи перед выбором индексов. |
+| [23](weeks/23.md) | [PostgreSQL · Backup and Restore](https://www.postgresql.org/docs/current/backup.html) | Сравни логическую копию и физическое резервирование. |
+| [25](weeks/25.md) | [LINDDUN](https://linddun.org/) | Добавь к модели потоков вопрос о связывании действий одного человека. |
+| [27](weeks/27.md) | [OWASP · Secrets Management](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html) | Определи владельца ротации и срок действия каждого вида секрета. |
+| [28](weeks/28.md) | [W3C · WebAuthn](https://www.w3.org/TR/webauthn-3/) | Используй терминологию relying party и authenticator при разборе схемы. |
+| [30](weeks/30.md) | [OAuth · RFC 9700](https://www.rfc-editor.org/rfc/rfc9700) | Сопоставь рекомендации с настройками готового клиента. |
+| [31](weeks/31.md) | [MDN · textContent](https://developer.mozilla.org/en-US/docs/Web/API/Node/textContent) | Проверь, как текст представляется в DOM. |
+| [32](weeks/32.md) | [MDN · postMessage](https://developer.mozilla.org/en-US/docs/Web/API/Window/postMessage) | Выпиши требования к отправителю и получателю сообщения. |
+| [35](weeks/35.md) | [OpenAPI · спецификация](https://spec.openapis.org/oas/latest.html) | Раздели schemas, requestBody и responses. |
+| [37](weeks/37.md) | [GraphQL · Authorization](https://graphql.org/learn/authorization/) | Объясни, какое решение должно совпадать у REST и GraphQL. |
+| [39](weeks/39.md) | [OpenSSF · курсы](https://openssf.org/training/) | Выбери обучение безопасной разработке и сопоставь одну тему с собственным ревью. |
+| [40](weeks/40.md) | [Docker · Build context](https://docs.docker.com/build/concepts/context/) | Сверь структуру учебного Dockerfile и контекст сборки. |
+| [43](weeks/43.md) | [SPDX](https://spdx.dev/) | Сравни назначение SPDX и CycloneDX для учёта компонентов. |
+| [45](weeks/45.md) | [Terraform · учебные материалы](https://developer.hashicorp.com/terraform/tutorials) | Сначала выбери локальный пример. Не создавай платную инфраструктуру ради упражнения. |
+| [46](weeks/46.md) | [Kubernetes · русская документация](https://kubernetes.io/ru/docs/home/) | Разбери Pod, Service и Deployment. Точные поля сверяй с документацией своей версии. |
+| [48](weeks/48.md) | [Prometheus · типы метрик](https://prometheus.io/docs/concepts/metric_types/) | Сопоставь счётчик запросов, текущую длину очереди и длительность операций. |
+| [49](weeks/49.md) | [Google SRE · Alerting on SLOs](https://sre.google/workbook/alerting-on-slos/) | Выбери временное окно и объясни компромисс между задержкой и шумом. |
+| [50](weeks/50.md) | [Google SRE · Incident Response](https://sre.google/workbook/incident-response/) | Раздели координацию, техническую работу и коммуникацию. |
+| [51](weeks/51.md) | [NIST · Privacy Framework](https://www.nist.gov/privacy-framework) | Проверь наличие владельца у каждой стадии жизненного цикла данных. |
+| [52](weeks/52.md) | [GitHub · About READMEs](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes) | Проверь, можно ли начать работу с главной страницы без личной консультации. |
+
 ## Где заниматься
 
 | Платформа | Что выбрать | Режим |
