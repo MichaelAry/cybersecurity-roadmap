@@ -4,6 +4,26 @@
 
 Сначала посмотри на ожидаемый результат недели. Отведи чтению два подхода по 60–90 минут. После каждого закрой материал, нарисуй схему или объясни пример своими словами. Если пример не получается, вернись к конкретному разделу. В одной неделе достаточно одного основного текста.
 
+## По направлениям
+
+Эта полка дополняет основную подборку. Номера недель в таблицах ниже относятся к сохранённому календарю. В карте можно переходить напрямую к интересующей области.
+
+| Направление | Литература | Главный вопрос |
+|---|---|---|
+| [Память](topics/02.md) | Randal Bryant, David O’Hallaron · Computer Systems: A Programmer’s Perspective | Как представление чисел и распределение памяти влияют на корректность? |
+| [Алгоритмы](topics/03.md) | Pat Morin · [Open Data Structures](https://opendatastructures.org/) | Что определяет стоимость операции при росте данных? |
+| [Linux](topics/07.md) | Brian Ward · How Linux Works | Как связаны запуск служб, файловые системы и процессы? |
+| [Сети](topics/11.md) | W. Richard Stevens, Kevin Fall · TCP/IP Illustrated, Volume 1 | Что происходит при задержках и потере связи? |
+| [HTTP](topics/13.md) | Ilya Grigorik · [High Performance Browser Networking](https://hpbn.co/) | Как браузер расходует время на установку связи? Для HTTP/3 сверяйся с [RFC 9114](https://www.rfc-editor.org/rfc/rfc9114). |
+| [Распределённые системы](topics/18.md) | Maarten van Steen, Andrew Tanenbaum · [Distributed Systems](https://www.distributed-systems.net/index.php/books/ds4/) | Какие выводы можно сделать при частичном отказе? |
+| [Архитектура](topics/20.md) | Saltzer, Schroeder · [The Protection of Information in Computer Systems](https://web.mit.edu/Saltzer/www/publications/protection/) | Как обосновать разделение привилегий? |
+| [Модели угроз](topics/21.md) | Izar Tarandach, Matthew Coles · Threat Modeling: A Practical Guide for Development Teams | Как обновлять модель вместе с архитектурой? |
+| [Идентичность](topics/29.md) | Justin Richer, Antonio Sanso · OAuth 2 in Action | Как разделить клиента и ресурс? Современные рекомендации проверяй по [RFC 9700](https://www.rfc-editor.org/info/rfc9700/). |
+| [Данные](topics/37.md) | OWASP · [Cheat Sheet Series](https://cheatsheetseries.owasp.org/) | Где заканчивается валидация и начинается безопасная обработка данных? |
+| [API](topics/41.md) | Arnaud Lauret · The Design of Web APIs | Как определить контракт и совместимость версий? |
+| [Надёжность](topics/60.md) | Michael Nygard · Release It! | Как локализовать отказ зависимости? |
+| [Конфиденциальность](topics/62.md) | NIST · [Privacy Engineering](https://www.nist.gov/itl/applied-cybersecurity/privacy-engineering) | Как связать свойства данных и требования к системе? |
+
 ## Открытые книги, конспекты и руководства
 
 ### Старт · система и инструменты
