@@ -1,3 +1,5 @@
+[Связь экзаменов с 18 профессиями](PATHS.md) · [Web Security](WEB.md)
+
 [Карта](README.md) · [Все темы](INDEX.md) · [Каталог](LIBRARY.md) · [Сертификаты](CERTS.md)
 
 # Карта сертификаций

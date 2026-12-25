@@ -1,6 +1,23 @@
-[Карта](README.md) · [Реестр требований](TEMPLATES.md)
+[Карта](README.md) · [Web](WEB.md) · [Источники](LIBRARY.md)
 
-# От категории риска к проверяемому требованию
+# Как выбрать стандарт
+
+| Вопрос | Источник | Где это на карте |
+|---|---|---|
+| Что организация хочет защитить? | [NIST CSF 2.0](https://www.nist.gov/cyberframework) | [Профиль зрелости](topics/72.md) |
+| Какие меры приоритетны? | [CIS Controls](https://www.cisecurity.org/controls) | [Риск](topics/69.md) |
+| Как описать и оценить контроль? | [NIST SP 800-53](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final), [53A](https://csrc.nist.gov/pubs/sp/800/53/a/r5/final) | [Свидетельства](topics/71.md) |
+| Где проходит граница ответственности? | [NIST Zero Trust](https://csrc.nist.gov/pubs/sp/800/207/final) | [Архитектура](topics/133.md) |
+| Как настраивать платформу? | [CIS Benchmarks](https://www.cisecurity.org/cis-benchmarks) | [Базовая конфигурация](topics/79.md) |
+| Что контролировать в разработке? | [NIST SSDF](https://csrc.nist.gov/projects/ssdf), [SLSA](https://slsa.dev/) | [Поставка ПО](topics/114.md) |
+| Как подготовиться к инциденту? | [NIST SP 800-61](https://csrc.nist.gov/Projects/incident-response) | [Триаж](topics/103.md) |
+| Какие вопросы характерны для OT? | [NIST SP 800-82](https://csrc.nist.gov/pubs/sp/800/82/r3/final) | [Промышленные системы](topics/125.md) |
+| Что учитывать в ИИ? | [NIST AI RMF](https://www.nist.gov/itl/ai-risk-management-framework) | [Риск ИИ](topics/127.md) |
+| Что проверять в мобильном клиенте? | [MASVS](https://mas.owasp.org/MASVS/) | [Мобильная платформа](topics/121.md) |
+
+Применимость зависит от системы и цели проверки. Для официальной оценки зафиксируй редакцию и область охвата. Материалы ниже раскрывают веб-часть.
+
+## От категории риска к проверяемому требованию
 
 Начни с [OWASP Top 10:2025](https://owasp.org/Top10/2025/) и [API Security Top 10:2023](https://api-security.owasp.org/editions/2023/en/0x11-t10/). Для точных требований используй [ASVS 5.0.0](https://asvs.owasp.org/downloads/), для способов реализации — [Cheat Sheet Series](https://cheatsheetseries.owasp.org/). Таблицы ниже дают учебные примеры проверок, официальные идентификаторы ASVS бери из выбранной редакции.
 
